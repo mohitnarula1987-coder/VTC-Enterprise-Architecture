@@ -113,6 +113,37 @@ Preserve institutional memory: what was discussed, what was approved, what remai
 
 ---
 
+## Session — 2026-07-29 (Item Master Blueprint v0.1 skeleton)
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-07-29 |
+| Topic | Author Item Master Blueprint Phase 1 skeleton (TBD only) |
+
+### Approved Decisions
+
+| Decision ID | Title |
+|-------------|-------|
+| — | **None new.** Referenced existing DEC-20260729-001, DEC-20260729-002 only |
+
+### Pending Decisions
+
+| Topic | Notes |
+|-------|-------|
+| Item identity uniqueness | Blueprint §9 TBD |
+| Variant axes / stocking level | Blueprint §11 TBD |
+| Barcode uniqueness | Blueprint §12 TBD |
+| UOM / GST / Template / Lifecycle | Blueprint §§13–15, 22 TBD |
+| Minimum Approved set before implementation | Blueprint §26 Q9 |
+
+### Next Discussion
+
+1. PMO workshop to replace Item Master TBD sections with Proposed → Approved Decisions.  
+2. Confirm Product Definition Engine outputs before Item Identity rules.  
+3. Keep repository version at **v0.2.0**; evolve **Item Master Blueprint** versions independently.
+
+---
+
 ## Session — 2026-07-29 (v0.2.0 upgrade)
 
 | Field | Value |
