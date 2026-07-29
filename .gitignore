@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Secrets (never store credentials here)
+.env
+.env.*
+*.pem
+
+# Forbidden runtime artifacts (this repo is documentation-only)
+node_modules/
+dist/
+build/
+*.js
+*.ts
+*.tsx
+*.jsx
+*.sql
+*.py
+*.cs
+package.json
+package-lock.json
