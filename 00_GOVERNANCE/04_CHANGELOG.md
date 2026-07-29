@@ -1,7 +1,7 @@
 ﻿# Changelog
 
 **Repository:** VTC-Enterprise-Architecture  
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** Active  
 **Last Updated:** 2026-07-29
 
@@ -103,6 +103,7 @@ Provide an immutable audit trail of architecture documentation releases and mate
 | Decision ID | Title | Status |
 |-------------|-------|--------|
 | DEC-20260729-001 | Initialize Enterprise Architecture Repository | Approved |
+| DEC-20260729-002 | Adopt v0.2.0 governance framework | Approved |
 
 ---
 
@@ -111,6 +112,34 @@ Provide an immutable audit trail of architecture documentation releases and mate
 | Version | Date | Author | Change |
 |---------|------|--------|--------|
 | 0.1.0 | 2026-07-29 | PMO / Cursor | Initial changelog |
+| 0.2.0 | 2026-07-29 | PMO / Cursor | Added v0.2.0 release section |
+
+---
+
+## [0.2.0] — 2026-07-29
+
+### Added
+
+- `00_GOVERNANCE/06_ARCHITECTURE_REVIEW_BOARD.md`  
+- `00_GOVERNANCE/07_ENTERPRISE_PRINCIPLES.md`  
+- `00_GOVERNANCE/08_IMPLEMENTATION_POLICY.md`  
+- `00_GOVERNANCE/09_STATUS_DEFINITIONS.md`  
+- `01_ENTERPRISE/04_DOMAIN_DEPENDENCY_MAP.md`  
+- `01_ENTERPRISE/05_ENTERPRISE_TERMINOLOGY.md`  
+- `12_APPENDIX/02_READING_ORDER.md`  
+- Decision **DEC-20260729-002** — Adopt v0.2.0 governance framework  
+
+### Changed
+
+- `README.md` — Reading Order, workflows, repository rules, versioning, branch strategy, contribution rules  
+- `03_DECISION_REGISTER.md` — expanded fields (Decision Status, Priority, Implementation Version, Superseded By, Related Decisions, Business/Technical Risk); DEC-20260729-001 enriched **without changing Decision ID**  
+- `VERSION` → `0.2.0`  
+
+### Notes
+
+- No existing documents deleted  
+- No existing Decision IDs changed  
+- Documentation only — VTC ONE not modified  
 
 ---
 

@@ -1,7 +1,7 @@
 ﻿# Session Summaries
 
 **Repository:** VTC-Enterprise-Architecture  
-**Version:** 0.1.0  
+**Version:** 0.2.0  
 **Status:** Active  
 **Last Updated:** 2026-07-29
 
@@ -100,6 +100,7 @@ Preserve institutional memory: what was discussed, what was approved, what remai
 | Decision ID | Title | Status |
 |-------------|-------|--------|
 | DEC-20260729-001 | Initialize Enterprise Architecture Repository | Approved |
+| DEC-20260729-002 | Adopt v0.2.0 governance framework | Approved |
 
 ---
 
@@ -108,6 +109,38 @@ Preserve institutional memory: what was discussed, what was approved, what remai
 | Version | Date | Author | Change |
 |---------|------|--------|--------|
 | 0.1.0 | 2026-07-29 | PMO / Cursor | Initial session log |
+| 0.2.0 | 2026-07-29 | PMO / Cursor | Added v0.2.0 session entry |
+
+---
+
+## Session — 2026-07-29 (v0.2.0 upgrade)
+
+| Field | Value |
+|-------|-------|
+| Date | 2026-07-29 |
+| Topic | Upgrade Enterprise Architecture Repository to v0.2.0 (governance framework) |
+
+### Approved Decisions
+
+| Decision ID | Title |
+|-------------|-------|
+| DEC-20260729-002 | Adopt v0.2.0 governance and enterprise framework |
+
+### Pending Decisions
+
+| Topic | Notes |
+|-------|-------|
+| Domain ownership RACI | Named owners per folder |
+| Item Master workshop agenda | First deep-dive domain |
+| Inventory ownership formalization | Align with Stock Model |
+| Commercial ≠ Cost as formal principle | Candidate ER-EP-011 |
+| Batch vs Lot official distinction | Terminology refinement |
+
+### Next Discussion
+
+1. Item Master Blueprint workshop (per Domain Dependency Map).  
+2. Confirm Business Owner approvers per domain.  
+3. Decide whether “Approved with Conditions” becomes a ninth Decision Status.
 
 ---
 
